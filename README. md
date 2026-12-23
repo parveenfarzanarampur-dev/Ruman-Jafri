@@ -1,0 +1,13 @@
+# Spice-Archive
+
+Apna khud ka AI Video Factory.
+
+- Auto GPU Switch: Kaggle / Colab
+- Auto Off: Kaam khatam, GPU band
+- Brain: Chat
+- Edit: FFmpeg
+- Caption + Thumbnail: Auto
+
+## Files
+- config.json - Master Switch
+- main.py - Starter
