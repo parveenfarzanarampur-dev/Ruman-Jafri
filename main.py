@@ -1,28 +1,31 @@
-import json
-from brain.brain import make_story
-from gpu.gpu import get_gpu, auto_off
+from brain import make_story
 from voice.voice import make_voice
+from gpu.gpu import make_video
 from edit.edit import edit_video
 from caption.caption import make_caption
 from thumbnail.thumbnail import make_thumbnail
+import json
 
 with open("config.json") as f:
     config = json.load(f)
 
-print("Spice-Archive Started -", config["project"])
-print("GPU:", get_gpu())
-
+print("Brain: story bana raha hu...")
 story = make_story("Sapna")
 print("Story:", story)
 
-voice = make_voice(story)
-print("Voice:", voice)
+print("Voice: awaaz bana raha hu...")
+make_voice(story)
 
-video = edit_video()
-print("Video:", video)
+print("GPU: video bana raha hu...")
+make_video()
 
-print("Caption:", make_caption())
-print("Thumbnail:", make_thumbnail())
+print("Edit: video edit kar raha hu...")
+edit_video()
 
-auto_off()
+print("Caption: caption bana raha hu...")
+make_caption()
+
+print("Thumbnail: thumbnail bana raha hu...")
+make_thumbnail()
+
 print("Sab ho gaya!")
