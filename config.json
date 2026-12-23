@@ -1,0 +1,12 @@
+{
+  "project": "Spice-Archive",
+  "autoswitch": true,
+  "auto_off": true,
+  "gpu_list": ["kaggle", "google-colab"],
+  "model_list": ["wan2gp"],
+  "voice_list": ["kokoro", "elevenlabs"],
+  "brain": "chat",
+  "edit": "ffmpeg",
+  "caption": true,
+  "thumbnail": true
+}
