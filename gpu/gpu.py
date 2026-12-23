@@ -4,3 +4,6 @@ def get_gpu():
 
 def auto_off():
     print("Kaam khatam, GPU band")
+
+def make_video():
+    print("Video ban gaya")
